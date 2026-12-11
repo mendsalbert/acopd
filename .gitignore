@@ -1,0 +1,41 @@
+# Data (images + extracted features — too large for git)
+data/raw/
+data/processed/
+data/features.pkl
+
+# Model / result binaries
+*.pkl
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.onnx
+
+# Large result figures
+results/**/*.png
+results/**/*.jpg
+results/**/*.jpeg
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.env
+
+# Jupyter / IDE
+.ipynb_checkpoints/
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Logs / caches
+*.log
+.cache/
+.pytest_cache/
+.mypy_cache/

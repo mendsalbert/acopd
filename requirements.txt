@@ -1,0 +1,13 @@
+numpy
+opencv-python
+matplotlib
+seaborn
+tqdm
+scipy
+scikit-image
+scikit-learn
+xgboost
+torch
+torchvision
+timm
+Pillow
